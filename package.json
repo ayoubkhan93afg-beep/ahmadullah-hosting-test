@@ -1,0 +1,13 @@
+
+{
+  "name": "ahmadullah-hosting-test",
+  "version": "1.0.0",
+  "description": "Ahmadullah Weather Hosting Test",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
